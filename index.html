@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oraux de Spécialité - Mathématiques</title>
+    <meta name="description"
+        content="Sujets pour les oraux de rattrapage ou grand oral, spécialité maths, géométrie dans l'espace.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- MathJax for formula rendering -->
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <main id="home-view">
+            <header>
+                <div class="header-content">
+                    <h1>Géométrie dans l'Espace</h1>
+                    <p>Baccalauréat Spécialité Mathématiques</p>
+                    <div class="stats">36 sujets</div>
+                </div>
+            </header>
+
+            <div class="subject-grid" id="subject-grid">
+                <!-- Les sujets seront injectés ici par le JS -->
+            </div>
+        </main>
+
+        <main id="subject-view" class="hidden">
+            <div class="subject-header">
+                <button id="btn-back" class="btn btn-secondary">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                    Retour aux sujets
+                </button>
+                <div class="timer">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span id="time-display">15:00</span>
+                </div>
+            </div>
+
+            <div class="subject-content">
+                <h2 id="subject-title">Sujet 1</h2>
+
+                <div class="card context-card">
+                    <h3>Contexte</h3>
+                    <p id="subject-context"></p>
+                </div>
+
+                <div class="affirmations-container">
+                    <div class="card affirmation-card">
+                        <div class="affirmation-header">
+                            <h3>Affirmation 1</h3>
+                            <button class="btn btn-outline" id="btn-corr-1">Afficher correction 1</button>
+                        </div>
+                        <div class="statement-box">
+                            <p id="subject-aff1"></p>
+                        </div>
+                        <div class="correction hidden" id="correction-1">
+                            <div class="badge" id="badge-1"></div>
+                            <p class="explanation" id="exp-1"></p>
+                        </div>
+                    </div>
+
+                    <div class="card affirmation-card">
+                        <div class="affirmation-header">
+                            <h3>Affirmation 2</h3>
+                            <button class="btn btn-outline" id="btn-corr-2">Afficher correction 2</button>
+                        </div>
+                        <div class="statement-box">
+                            <p id="subject-aff2"></p>
+                        </div>
+                        <div class="correction hidden" id="correction-2">
+                            <div class="badge" id="badge-2"></div>
+                            <p class="explanation" id="exp-2"></p>
+                        </div>
+                    </div>
+
+                    <div class="card affirmation-card hidden" id="card-aff3">
+                        <div class="affirmation-header">
+                            <h3>Affirmation 3</h3>
+                            <button class="btn btn-outline" id="btn-corr-3">Afficher correction 3</button>
+                        </div>
+                        <div class="statement-box">
+                            <p id="subject-aff3"></p>
+                        </div>
+                        <div class="correction hidden" id="correction-3">
+                            <div class="badge" id="badge-3"></div>
+                            <p class="explanation" id="exp-3"></p>
+                        </div>
+                    </div>
+
+                    <div class="card affirmation-card hidden" id="card-aff4">
+                        <div class="affirmation-header">
+                            <h3>Affirmation 4</h3>
+                            <button class="btn btn-outline" id="btn-corr-4">Afficher correction 4</button>
+                        </div>
+                        <div class="statement-box">
+                            <p id="subject-aff4"></p>
+                        </div>
+                        <div class="correction hidden" id="correction-4">
+                            <div class="badge" id="badge-4"></div>
+                            <p class="explanation" id="exp-4"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- External scripts -->
+    <script src="subjects.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
